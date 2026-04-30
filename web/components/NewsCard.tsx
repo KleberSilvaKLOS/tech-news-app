@@ -12,7 +12,7 @@ export function NewsCard({ title, category, excerpt}: NewsProps) {
       borderRadius: '8px',
       padding: '1.5rem',
       backgroundColor: '#242424',
-      transition: 'transform 0.2s'
+      transition: 'transform 0.2s',
       cursor: 'pointer'
     }}>
       <span style={{ color: '#646cff', fontSize: '0.8rem', fontWeight: 'bold', textTransform: 'uppercase' }}>
